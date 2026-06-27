@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# User-specific button screenshots (add your own locally)
+UI/*.png
+UI/*.jpg
+UI/*.jpeg
+UI/*.webp
+
+# Logs / local data
+*.log
